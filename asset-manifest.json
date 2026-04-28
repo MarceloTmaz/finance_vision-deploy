@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/finance_vision-deploy/static/css/main.159b020b.css",
+    "main.js": "/finance_vision-deploy/static/js/main.6030d445.js",
+    "static/js/453.3ef6fe3a.chunk.js": "/finance_vision-deploy/static/js/453.3ef6fe3a.chunk.js",
+    "index.html": "/finance_vision-deploy/index.html",
+    "main.159b020b.css.map": "/finance_vision-deploy/static/css/main.159b020b.css.map",
+    "main.6030d445.js.map": "/finance_vision-deploy/static/js/main.6030d445.js.map",
+    "453.3ef6fe3a.chunk.js.map": "/finance_vision-deploy/static/js/453.3ef6fe3a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.159b020b.css",
+    "static/js/main.6030d445.js"
+  ]
+}
